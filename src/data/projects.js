@@ -307,7 +307,7 @@ export const projects = [
         {
           eyebrow: 'The Journey',
           heading: 'Organizing new information',
-          body: "After the first prototype, the engineering team introduced additional cameras, new arm configurations, and navigation features. I was used to iterating based on user needs, but this was my first time designing around evolving hardware constraints like overheating and limited computing power. This experience taught me the importance of working closely with engineers to create a UI that could adapt to both user needs and technical limitations.",
+          body: "After the first prototype, the engineering team added more cameras, arm designs, and navigation features. I was used to making changes based on user feedback, but this was my first time working with hardware limitations like overheating and limited computing power. I learned how important it is to work closely with engineers to balance user needs with what the hardware can support.",
           image: true,
         },
         {
