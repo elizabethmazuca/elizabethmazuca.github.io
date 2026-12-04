@@ -118,6 +118,35 @@
   margin-top: 12px;
 }
 
+.case-study__body--bullet {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+/* Default bullet: a small dot, vertically centred on the first line */
+.case-study__bullet {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-top: calc(0.8em - 3px);
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.case-study__bullet--key {
+  width: 16px;
+  height: 16px;
+  margin-top: calc(0.8em - 8px);
+  border-radius: 0;
+  background: none;
+  color: #e8792b;
+}
+
+.case-study__bullet--key svg {
+  display: block;
+}
+
 .case-study__split {
   display: flex;
   align-items: center;

@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import CaravanHero from '../components/CaravanHero.jsx'
 import WordleHero from '../components/WordleHero.jsx'
@@ -6,6 +7,7 @@ import Carousel from '../components/Carousel.jsx'
 import EventLog from '../components/EventLog.jsx'
 import ImageSlot from '../components/ImageSlot.jsx'
 import LottieSlot from '../components/LottieSlot.jsx'
+import OrderCard from '../components/OrderCard.jsx'
 import PollPrototype from '../components/PollPrototype.jsx'
 import PokeNotification from '../components/PokeNotification.jsx'
 import RoverScience from '../components/RoverScience.jsx'
@@ -19,17 +21,17 @@ import { renderRichText } from '../utils/richText.jsx'
 import './ProjectDetail.css'
 
 function renderBody(body, links) {
-  if (!links || !links.length) return body
+  if (!links || !links.length) return renderRichText(body)
   const matches = links
     .map((link) => ({ ...link, idx: body.indexOf(link.text) }))
     .filter((link) => link.idx !== -1)
     .sort((a, b) => a.idx - b.idx)
-  if (!matches.length) return body
+  if (!matches.length) return renderRichText(body)
 
   const nodes = []
   let cursor = 0
   matches.forEach((match, i) => {
-    nodes.push(body.slice(cursor, match.idx))
+    nodes.push(<Fragment key={`t${i}`}>{renderRichText(body.slice(cursor, match.idx))}</Fragment>)
     nodes.push(
       <a
         key={i}
@@ -43,9 +45,18 @@ function renderBody(body, links) {
     )
     cursor = match.idx + match.text.length
   })
-  nodes.push(body.slice(cursor))
+  nodes.push(<Fragment key="tend">{renderRichText(body.slice(cursor))}</Fragment>)
   return nodes
 }
+
+const KeyIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M2.6 17.4A2 2 0 0 0 2 18.8V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.2a2 2 0 0 0 1.4-.6l.8-.8a6.5 6.5 0 1 0-4-4z" />
+    <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+  </svg>
+)
+
+const BULLET_ICONS = { key: KeyIcon }
 
 function CaseStudySection({ section }) {
   const placeholderCount = section.images || (section.image || section.lottie ? 1 : 0)
@@ -59,11 +70,25 @@ function CaseStudySection({ section }) {
 
   const bodyEl = section.body && (
     <>
-      {section.body.split('\n\n').map((paragraph, i) => (
-        <p key={i} className="case-study__body">
-          {renderBody(paragraph, bodyLinks)}
-        </p>
-      ))}
+      {section.body.split('\n\n').map((paragraph, i) => {
+        // Paragraphs starting with "- " are bullets; `bulletIcon` swaps the dot for an icon
+        if (paragraph.startsWith('- ')) {
+          const Icon = BULLET_ICONS[section.bulletIcon]
+          return (
+            <p key={i} className="case-study__body case-study__body--bullet">
+              <span className={`case-study__bullet${Icon ? ` case-study__bullet--${section.bulletIcon}` : ''}`}>
+                {Icon ? <Icon /> : null}
+              </span>
+              <span>{renderBody(paragraph.slice(2), bodyLinks)}</span>
+            </p>
+          )
+        }
+        return (
+          <p key={i} className="case-study__body">
+            {renderBody(paragraph, bodyLinks)}
+          </p>
+        )
+      })}
     </>
   )
 
@@ -346,6 +371,7 @@ function CaseStudySection({ section }) {
 
       {section.demo === 'separation' && <SeparationAlert />}
       {section.demo === 'poke' && <PokeNotification />}
+      {section.demo === 'order-card' && <OrderCard />}
       {section.demo === 'rover-science' && <RoverScience />}
       {section.demo === 'rover-system' && <RoverSystem />}
       {section.demo === 'event-log' && <EventLog />}

@@ -206,7 +206,7 @@ export const projects = [
         {
           eyebrow: 'The Challenge',
           heading: 'Designing for Speedy Mars Missions',
-          body: "Our team competed in the annual Rover Challenge where teams operate next generation Mars rovers under intense time pressure. As the UI/UX lead I knew every second counted so I focused on making an intuitive interface as I realized that an intuitive dashboard would be a competitive advantage.",
+          body: "Our team competed in the annual Rover Challenge where teams operate rovers under intense pressure. As the UI/UX lead I knew every second counted so I focused on making an intuitive interface because I realized that an intuitive dashboard would be a *competitive advantage*.",
         },
         {
           image: '/images/work/titan-rover/contestinfo.png',
@@ -215,13 +215,13 @@ export const projects = [
           eyebrow: 'Unexpected Terrain',
           heading: 'Clean UI, Messy Reality',
           body: "As new hardware was added throughout development, the worst (but kind of fun) part was that the interface had to continuously adapt without becoming cluttered.",
-          image: '/images/work/titan-rover/amazonroversc.png',
-          imageSize: 'compact',
+          demo: 'order-card',
         },
         {
           eyebrow: 'Research',
           heading: 'Highly Technical Hiccups',
-          body: "I created a survey with the science team revealed two key problems.\n\n1. Technical jargon was difficult to understand\n\n2. Critical system information wasn't always visible when operators needed it.\n\nThese findings guided me to simplify technical labels and keep essential system states visible across the interface.",
+          body: "I created a survey with the science team revealed two key problems.\n\n- Technical jargon was difficult to understand\n\n- Critical system information wasn't always visible when operators needed it.\n\nThese findings guided me to simplify technical labels and keep essential system states visible across the interface.",
+          bulletIcon: 'key',
           image: '/images/work/titan-rover/roveranswer.png',
           caption: 'Rover controls survey to gather more insight',
         },
