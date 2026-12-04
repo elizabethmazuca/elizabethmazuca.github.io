@@ -235,18 +235,52 @@
   color: var(--rs-red);
 }
 
-/* Gentle pulse while the alert is up, to pull the operator's eye */
-.sys__alert--on .sys__alert-icon {
-  animation: sys-pulse 1.4s ease-in-out infinite;
+/* The whole alert pulses while it's up, to pull the operator's eye: a sharp
+   beat (red ring snaps out, border and fill flash brighter, a tiny bump in size),
+   then a rest. Starts once the pop-in has landed. Uses `scale` (not transform)
+   so it doesn't fight the pop-in transition. */
+.sys__alert--on {
+  animation: sys-pulse 1.6s 0.45s infinite;
 }
 
 @keyframes sys-pulse {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgb(229 72 59 / 0.45);
+  0% {
+    scale: 1;
+    border-top-color: #6b2a24;
+    border-right-color: #6b2a24;
+    border-bottom-color: #6b2a24;
+    background: #1c1213;
+    box-shadow:
+      0 14px 34px rgb(0 0 0 / 0.55),
+      0 0 0 0 rgb(229 72 59 / 0.3);
+    animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
   }
-  50% {
-    box-shadow: 0 0 0 6px rgb(229 72 59 / 0);
+  8% {
+    scale: 1.012;
+    border-top-color: #e5483b;
+    border-right-color: #e5483b;
+    border-bottom-color: #e5483b;
+    background: #2a1416;
+  }
+  35% {
+    scale: 1;
+    border-top-color: #6b2a24;
+    border-right-color: #6b2a24;
+    border-bottom-color: #6b2a24;
+    background: #1c1213;
+    box-shadow:
+      0 14px 34px rgb(0 0 0 / 0.55),
+      0 0 0 9px rgb(229 72 59 / 0);
+  }
+  100% {
+    scale: 1;
+    border-top-color: #6b2a24;
+    border-right-color: #6b2a24;
+    border-bottom-color: #6b2a24;
+    background: #1c1213;
+    box-shadow:
+      0 14px 34px rgb(0 0 0 / 0.55),
+      0 0 0 9px rgb(229 72 59 / 0);
   }
 }
 
@@ -287,7 +321,7 @@
     transition: none;
   }
 
-  .sys__alert--on .sys__alert-icon {
+  .sys__alert--on {
     animation: none;
   }
 }

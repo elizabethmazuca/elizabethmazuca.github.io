@@ -313,7 +313,7 @@ export const projects = [
         {
           eyebrow: 'Getting Ready for competition',
           heading: 'Rover on standby',
-          body: "As of right now we submitted our project and are waiting to see if we are able to compete in the collegiate rover competition. But of course, that doesn't stop us from adding new features and fun!",
+          body: "We submitted our project but are unable to compete in the competition. But of course, that doesn't stop us from adding new features and fun!",
           image: '/images/work/titan-rover/roverpic.jpg',
           imageSize: 'small',
         },
