@@ -21,7 +21,7 @@ const POINTS = [
   ['ZED2i Camera', 100, 7, 'right', false, 'ZED2i stereo camera', 'Measures depth and distance to understand surroundings.'],
   ['A* Path', 50, 6, 'below', false, 'A* path generation', 'Calculates a navigational path through mapped terrain.'],
   ['Arm Wrist Camera', 100, 6, 'below', false, 'Arm wrist ZED camera', 'Provides a closer view for robotic manipulation and autonomous typing.'],
-  ['Front Panoramic Camera', 75, 4, 'top', false, 'Front panoramic camera', 'Captures a wide view of terrain for geological observation.'],
+  ['Front Camera', 75, 4, 'top', false, 'Front panoramic camera', 'Captures a wide view of terrain for geological observation.'],
   ['Tire Tread', 0, 0, 'above', false, 'Redesigned tire tread', 'Improves traction and absorbs vibrations.'],
   ['Two-Claw Gripper', 125, 1, 'right', false, 'Two-claw gripper', 'Grabs and manipulates objects.'],
   ['Cooling Fans', 50, 1, 'above', false, 'Cooling fans', 'Increase airflow to reduce overheating risks.'],

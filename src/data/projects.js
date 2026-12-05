@@ -306,7 +306,7 @@ export const projects = [
         },
         {
           eyebrow: 'The Journey',
-          heading: 'Organizing new information',
+          heading: 'Designing Within Hardware Constraints',
           body: "After the first prototype, the engineering team added more cameras, arm designs, and navigation features. This was my first time working with hardware limitations like overheating and limited computing power. I learned how important it is to work closely with engineers to balance user needs with what the hardware can support.",
           demo: 'hot-crazy',
           caption: 'Hover over the points to learn more!',
