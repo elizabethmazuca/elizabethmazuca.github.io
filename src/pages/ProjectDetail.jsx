@@ -6,6 +6,7 @@ import CameraGrid from '../components/CameraGrid.jsx'
 import Carousel from '../components/Carousel.jsx'
 import EventLog from '../components/EventLog.jsx'
 import ImageSlot from '../components/ImageSlot.jsx'
+import HotCrazyChart from '../components/HotCrazyChart.jsx'
 import LottieSlot from '../components/LottieSlot.jsx'
 import OrderCard from '../components/OrderCard.jsx'
 import PollPrototype from '../components/PollPrototype.jsx'
@@ -372,6 +373,7 @@ function CaseStudySection({ section }) {
       {section.demo === 'separation' && <SeparationAlert />}
       {section.demo === 'poke' && <PokeNotification />}
       {section.demo === 'order-card' && <OrderCard />}
+      {section.demo === 'hot-crazy' && <HotCrazyChart />}
       {section.demo === 'rover-science' && <RoverScience />}
       {section.demo === 'rover-system' && <RoverSystem />}
       {section.demo === 'event-log' && <EventLog />}

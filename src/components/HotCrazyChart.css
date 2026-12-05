@@ -1,0 +1,193 @@
+.hot-crazy {
+  --hc-bg: #16181b;
+  --hc-grid: #262a2f;
+  --hc-axis: #4a4f55;
+  --hc-text: #e6e6e6;
+  --hc-muted: #8b8f94;
+  --hc-orange: #e8792b;
+  --hc-red: #e5483b;
+  --hc-dot: #b8bcc1;
+
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 28px 58px 16px;
+  border-radius: 10px;
+  background: var(--hc-bg);
+  font-family: 'Space Grotesk', var(--font-sans);
+  color: var(--hc-text);
+  text-align: left;
+}
+
+.hot-crazy__title {
+  margin: 0 0 14px;
+  font-size: clamp(18px, 3.6vw, 24px);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.hot-crazy__slash {
+  color: var(--hc-orange);
+}
+
+.hot-crazy__title a {
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #d6d6d6;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+.hot-crazy__title a:hover {
+  color: var(--hc-orange);
+}
+
+.hot-crazy__chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.hot-crazy__danger {
+  fill: rgb(229 72 59 / 0.12);
+}
+
+.hot-crazy__danger-label {
+  fill: var(--hc-red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hot-crazy__grid {
+  stroke: var(--hc-grid);
+  stroke-width: 1;
+}
+
+.hot-crazy__axis {
+  stroke: var(--hc-axis);
+  stroke-width: 1;
+}
+
+.hot-crazy__tick {
+  fill: var(--hc-muted);
+  font-size: 12px;
+}
+
+.hot-crazy__line {
+  stroke: var(--hc-orange);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.hot-crazy__dot {
+  fill: var(--hc-dot);
+  stroke: var(--hc-bg);
+  stroke-width: 2;
+}
+
+.hot-crazy__dot--danger {
+  fill: var(--hc-red);
+}
+
+.hot-crazy__label {
+  fill: var(--hc-text);
+  font-size: 13px;
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: var(--hc-bg);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.hot-crazy__axis-title {
+  fill: var(--hc-muted);
+  font-size: 13px;
+}
+
+.hot-crazy__axis-name {
+  fill: var(--hc-text);
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Points: hover target, plus a ring on the active one */
+.hot-crazy__point {
+  cursor: pointer;
+  outline: none;
+}
+
+.hot-crazy__hit {
+  fill: transparent;
+}
+
+.hot-crazy__dot {
+  transition: r 0.15s ease;
+}
+
+.hot-crazy__point--active .hot-crazy__dot,
+.hot-crazy__point:focus-visible .hot-crazy__dot {
+  r: 8;
+  stroke: var(--hc-orange);
+}
+
+.hot-crazy__point--active .hot-crazy__dot--danger,
+.hot-crazy__point:focus-visible .hot-crazy__dot--danger {
+  stroke: #ffb3ab;
+}
+
+/* Tooltip: a small console readout that follows the cursor */
+.hot-crazy__tip {
+  position: fixed;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 260px;
+  padding: 12px 14px 13px;
+  border: 1px solid #2f3338;
+  border-left: 3px solid var(--hc-orange);
+  border-radius: 6px;
+  background: #0e1012;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 0.35);
+  font-family: 'Space Grotesk', var(--font-sans);
+  pointer-events: none;
+  transform: translate(16px, 16px);
+}
+
+.hot-crazy__tip--left {
+  transform: translate(calc(-100% - 16px), 16px);
+}
+
+.hot-crazy__tip--danger {
+  border-left-color: var(--hc-red);
+}
+
+.hot-crazy__tip-name {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--hc-orange);
+}
+
+.hot-crazy__tip--danger .hot-crazy__tip-name {
+  color: var(--hc-red);
+}
+
+.hot-crazy__tip-desc {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--hc-text);
+}
+
+@media (max-width: 560px) {
+  .hot-crazy {
+    padding: 18px 12px 8px;
+  }
+}
