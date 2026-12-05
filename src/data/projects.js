@@ -293,7 +293,7 @@ export const projects = [
         {
           eyebrow: 'Design Decisions',
           heading: 'A/B testing',
-          body: 'I put the two prototypes head to head in a speed battle. We had teammates pilot the rover 3 different times and took the median speed. Prototype A speed was 2 minutes 5 seconds. Prototype B speed was 2 minutes 47 seconds.',
+          body: 'I put two prototypes head to head in a speed battle. We had teammates pilot the rover 3 different times and took the median speed. The results? Prototype A speed was 2 minutes 5 seconds. Prototype B speed was 2 minutes 47 seconds.',
           video: '/images/work/titan-rover/testing.mp4',
           imageSize: 'small',
           caption: 'A/B testing with the team',
@@ -312,7 +312,7 @@ export const projects = [
           caption: 'Hover over the points to learn more!',
         },
         {
-          eyebrow: 'Getting Ready for competition',
+          eyebrow: 'Currently',
           heading: 'Rover on standby',
           body: "We submitted our project but are unable to compete in the competition. But of course, that doesn't stop us from adding new features and fun!",
           image: '/images/work/titan-rover/roverpic.jpg',
