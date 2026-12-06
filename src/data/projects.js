@@ -237,7 +237,7 @@ export const projects = [
         {
           eyebrow: 'Research',
           heading: 'Studying What Works',
-          body: 'To design for a competitive environment, we researched proven control interface handbooks, including the NASA Crew Interface Encyclopedia. We examined how these system rules prioritize information, use color to signal urgency, and organize data to support fast, confident decisions. A recent thesis (Arzberger 2022) prototyped UIs for astronaut teleoperation of field robots. Best practices included alerting operators via pop-up dialogs for critical events (e.g. automatic scans) and one-button actions with progress bars and countdown warnings to prevent errors. These patterns ensured that crew attention was drawn to important status changes and that necessary actions required confirmation.',
+          body: 'To design for a competitive environment, we studied proven control interface guidelines, including the NASA Crew Interface Encyclopedia. We examined how these guidelines prioritize information, use color to signal urgency, and organize data for quick, confident decisions. A recent thesis (Arzberger 2022) explored interfaces for astronaut teleoperation of field robots. It highlighted practices like pop-up alerts for critical events, one-button actions, progress bars, and countdown warnings to prevent errors and keep operators informed.',
           bodyLinks: [
             { text: 'NASA Crew Interface Encyclopedia', href: 'https://www.nasa.gov/reference/10-0-crew-interfaces-vol-2/#hds-sidebar-nav-1' },
             { text: 'Arzberger 2022', href: 'https://robotik.informatik.uni-wuerzburg.de/telematics/download/BSc_Julius_Arzberger.pdf#:~:text=newly%20established%20sensor%20perimeter,To%20ensure' },
