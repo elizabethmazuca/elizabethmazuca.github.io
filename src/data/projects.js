@@ -220,7 +220,7 @@ export const projects = [
         {
           eyebrow: 'Research',
           heading: 'Highly Technical Hiccups',
-          body: "I created a survey with the science team revealed two key problems.\n\n- Technical jargon was difficult to understand\n\n- Critical system information wasn't always visible when operators needed it.\n\nThese findings guided me to simplify technical labels and keep essential system states visible across the interface.",
+          body: "I created a survey with the science team revealed two key problems.\n\n- Technical jargon was difficult to understand\n\n- Critical system information wasn't always visible when operators needed it.",
           bulletIcon: 'key',
           image: '/images/work/titan-rover/roveranswer.png',
           caption: 'Rover controls survey to gather more insight',
@@ -307,7 +307,7 @@ export const projects = [
         {
           eyebrow: 'The Journey',
           heading: 'Designing Within Hardware Constraints',
-          body: "After the first prototype, the engineering team added more cameras, arm designs, and navigation features. This was my first time working with hardware limitations like overheating and limited computing power. I learned how important it is to work closely with engineers to balance user needs with what the hardware can support.",
+          body: "Throughout the project, the engineering team added and removed all sorts of different features. This was my first time working with hardware limitations like overheating and limited computing power. I learned how important it is to work closely with engineers to balance user needs with what the hardware can support.",
           demo: 'hot-crazy',
           caption: 'Hover over the points to learn more!',
         },
