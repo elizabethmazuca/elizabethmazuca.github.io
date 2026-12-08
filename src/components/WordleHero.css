@@ -9,7 +9,7 @@
 .wordle-hero {
   position: relative;
   overflow: hidden;
-  background: #f5f3c3;
+  background: #f2f1e3; /* muted pale yellow */
 }
 
 /* Just the game card, sized to fill its box */

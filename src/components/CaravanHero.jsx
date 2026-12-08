@@ -54,7 +54,6 @@ export default function CaravanHero({ alt = '', scale = 1, align = 'center', cla
             Caravan Mode
             <CaravanIcon />
           </span>
-          <p className="ch__tagline">a better way to keep your party together on the road</p>
         </div>
 
         <div className="ch__phone">

@@ -1,7 +1,8 @@
 .caravan-hero {
   position: relative;
   overflow: hidden;
-  background: #d6ebf7;
+  /* Shows through the map's transparent water: a muted, barely-blue grey */
+  background: #d5dde5;
 }
 
 /* Fixed 1024×792 stage; CaravanHero.jsx scales it to cover the box */
@@ -117,29 +118,6 @@
   }
 }
 
-.ch__tagline {
-  margin-top: 26px !important;
-  font-family: Roboto, var(--font-sans);
-  font-size: 23px;
-  font-weight: 500;
-  color: #4b3f3b;
-  white-space: nowrap;
-  animation-name: ch-type;
-  animation-timing-function: steps(52, end);
-}
-
-/* Typed out left to right */
-@keyframes ch-type {
-  0%,
-  9% {
-    clip-path: inset(0 100% 0 0);
-  }
-  16%,
-  100% {
-    clip-path: inset(0 0 0 0);
-  }
-}
-
 @keyframes ch-intro {
   0%,
   19% {
@@ -236,15 +214,17 @@
   background: #1c1c1e;
 }
 
-/* Separation alert (matches SeparationAlert, sized for the phone) */
+/* Separation alert (matches SeparationAlert, sized for the phone). Sized and
+   placed to fully cover the green directions banner in nav-screen.webp
+   (x 7–324, y 46–164 on the screen) while staying centred. */
 .ch__alert {
   position: absolute;
-  top: 48px;
-  left: 10px;
-  right: 10px;
+  top: 40px;
+  left: 4px;
+  right: 4px;
   z-index: 3;
-  padding: 14px 14px 16px;
-  border-radius: 22px;
+  padding: 16px 16px 22px;
+  border-radius: 20px;
   background: #fff;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
   animation-name: ch-alert;
