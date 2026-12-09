@@ -352,7 +352,10 @@ function CaseStudySection({ section }) {
           ) : (
             <>
               <div className="case-study__split-media">{placeholderRowEl}</div>
-              <div className="case-study__split-text">{bodyEl}</div>
+              <div className="case-study__split-text">
+                {bodyEl}
+                {section.sideImage && <img src={section.sideImage} alt="" className="case-study__side-image" />}
+              </div>
             </>
           )}
         </div>

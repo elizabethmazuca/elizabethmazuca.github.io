@@ -1,7 +1,7 @@
 /* Fixed 1024×613 stage (the original Jitter canvas); TitanHero.jsx scales it to cover the box.
    Keyframe percentages are the original 60fps timings over the 3.17s loop. */
 .titan-hero {
-  --th-loop: 3.17s;
+  --th-loop: 6.75s; /* original Jitter loop was 3.17s; slowed, plus a 1.75s hold on the logo */
 
   position: relative;
   overflow: hidden;
@@ -50,7 +50,7 @@
     translate: 0 62px;
     animation-timing-function: cubic-bezier(0.3, 0, 0, 1);
   }
-  10.25%,
+  7.59%,
   100% {
     translate: 0 0;
   }
@@ -58,11 +58,11 @@
 
 @keyframes th-logo-settle {
   0%,
-  7.2% {
+  5.33% {
     scale: 1.1;
     animation-timing-function: cubic-bezier(0.5, 0, 0, 1);
   }
-  20.5%,
+  15.18%,
   100% {
     scale: 1;
   }
@@ -70,10 +70,10 @@
 
 @keyframes th-logo-fade {
   0%,
-  20.5% {
+  41.11% {
     opacity: 1;
   }
-  24%,
+  43.71%,
   100% {
     opacity: 0;
   }
@@ -95,12 +95,12 @@
 
 @keyframes th-page-in {
   0%,
-  27.7% {
+  46.44% {
     opacity: 0;
     translate: -120px 0;
     animation-timing-function: cubic-bezier(0, 0, 0, 1);
   }
-  52.9%,
+  65.11%,
   100% {
     opacity: 1;
     translate: 0 0;
@@ -110,11 +110,11 @@
 /* Drop uses margin-top so it can run alongside the slide's translate */
 @keyframes th-page-drop {
   0%,
-  42.2% {
+  57.18% {
     margin-top: 0;
     animation-timing-function: cubic-bezier(0.5, 0, 0, 1);
   }
-  51.4%,
+  64%,
   100% {
     margin-top: 170px;
   }
@@ -122,11 +122,11 @@
 
 @keyframes th-page-zoom {
   0%,
-  46.4% {
+  60.29% {
     scale: 1;
     animation-timing-function: cubic-bezier(0.5, 0, 0, 1);
   }
-  71.6%,
+  78.96%,
   100% {
     scale: var(--th-zoom, 1.6);
   }

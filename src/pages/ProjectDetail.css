@@ -169,9 +169,17 @@
   margin-top: 0;
 }
 
-.case-study__split-media .case-study__image--half {
+.case-study__split-media .case-study__image--half,
+.case-study__split-media .case-study__image--small {
   width: 280px;
   max-width: 100%;
+}
+
+.case-study__side-image {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin-top: 24px;
 }
 
 .case-study__split--compact {
