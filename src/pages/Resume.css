@@ -62,7 +62,17 @@
   grid-template-columns: 140px 1fr;
   gap: 24px;
   padding: 28px 40px;
-  border-top: 1px solid var(--border);
+  position: relative;
+}
+
+/* Thin divider inset to the content edges instead of a full-width border */
+.resume-card__section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 40px;
+  right: 40px;
+  border-top: 0.5px solid var(--border);
 }
 
 .resume-card__label {
@@ -92,6 +102,7 @@
   font-family: var(--font-serif);
   font-weight: 500;
   font-size: 17px;
+  line-height: 1.4;
   margin: 0;
 }
 
@@ -121,6 +132,14 @@
   max-width: 620px;
 }
 
+.resume-card__education {
+  gap: 0;
+}
+
+.resume-card__education .resume-entry__description {
+  margin: 6px 0 0;
+}
+
 .resume-card__skills {
   flex-direction: row;
   flex-wrap: wrap;
@@ -138,6 +157,11 @@
     grid-template-columns: 1fr;
     padding: 24px;
     gap: 10px;
+  }
+
+  .resume-card__section::before {
+    left: 24px;
+    right: 24px;
   }
 
   .resume-entry__row {

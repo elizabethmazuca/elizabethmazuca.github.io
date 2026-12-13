@@ -101,7 +101,7 @@ export default function Resume() {
 
         <div className="resume-card__section">
           <span className="resume-card__label">Education</span>
-          <div className="resume-card__content">
+          <div className="resume-card__content resume-card__education">
             <h3 className="resume-entry__title">{education.degree}</h3>
             <p className="resume-entry__description">{education.detail}</p>
           </div>
