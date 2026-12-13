@@ -65,7 +65,13 @@ export default function Resume() {
               </a>
             </p>
           </div>
-          <span className="resume-card__download">↓ Download PDF</span>
+          <a
+            className="resume-card__download"
+            href="/images/work/Elizabeth%20Mazuca%20Resume.pdf"
+            download="Elizabeth Mazuca Resume.pdf"
+          >
+            ↓ Download PDF
+          </a>
         </div>
 
         <div className="resume-card__section">
