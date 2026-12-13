@@ -74,6 +74,8 @@ export const skills = [
   'Interaction Design',
   'Design System',
   'Prototyping',
+  'Physical Device Interface Design',
+  'Robotics UI/UX',
   'Git/GitHub',
   'Claude',
   'Cursor',
@@ -93,4 +95,5 @@ export const skills = [
   'React JS',
   'Svelte',
   'C++',
+  'Raspberry Pi',
 ]

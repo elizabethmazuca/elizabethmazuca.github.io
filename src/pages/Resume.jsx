@@ -78,16 +78,7 @@ export default function Resume() {
         <div className="resume-card__section">
           <span className="resume-card__label">Experience</span>
           <div className="resume-card__content">
-            {experience.map((entry) => (
-              <ExperienceEntry key={entry.role + entry.org} entry={entry} />
-            ))}
-          </div>
-        </div>
-
-        <div className="resume-card__section">
-          <span className="resume-card__label" />
-          <div className="resume-card__content">
-            {experienceSecondary.map((entry) => (
+            {[...experience, ...experienceSecondary].map((entry) => (
               <ExperienceEntry key={entry.role + entry.org} entry={entry} />
             ))}
           </div>
