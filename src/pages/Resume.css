@@ -70,7 +70,8 @@
   content: '';
   position: absolute;
   top: 0;
-  left: 40px;
+  /* starts where the content column begins (padding 40 + label 140 + gap 24) */
+  left: 204px;
   right: 40px;
   border-top: 0.5px solid var(--border);
 }
