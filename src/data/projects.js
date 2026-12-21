@@ -137,13 +137,13 @@ export const projects = [
           heading: 'End Summary',
           body: 'After the trip, receive a curated summary of your journey’s key moments. This serves as a keepsake you can revisit and share with friends.',
           carousel: [
-            '/images/work/google-caravan/RouteRewind1.5.svg',
-            '/images/work/google-caravan/RouteRewind2.5.svg',
+            '/images/work/google-caravan/RouteRewind1.svg',
+            '/images/work/google-caravan/RouteRewind2.svg',
             '/images/work/google-caravan/RouteRewind3.5.svg',
             '/images/work/google-caravan/RouteRewind4.5.svg',
           ],
           carouselDevice: 'iphone',
-          carouselAspect: '393 / 852',
+          carouselAspect: '393 / 884',
           carouselMaxWidth: '200px',
         },
         {
